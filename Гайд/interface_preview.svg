@@ -1,0 +1,106 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#0f172a"/>
+    <stop offset="100%" stop-color="#1e293b"/>
+  </linearGradient>
+  <linearGradient id="primary" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#3b82f6"/>
+    <stop offset="100%" stop-color="#1d4ed8"/>
+  </linearGradient>
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+    <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+
+<!-- Background -->
+<rect width="1200" height="800" fill="url(#bg)" rx="12"/>
+
+<!-- Header -->
+<rect x="0" y="0" width="1200" height="48" fill="#1e293b"/>
+<rect x="16" y="10" width="28" height="28" rx="7" fill="url(#primary)"/>
+<path d="M22 24 L28 18 L34 24" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<text x="52" y="28" fill="white" font-size="16" font-weight="700" font-family="system-ui">FlowForge</text>
+
+<!-- User menu -->
+<circle cx="1156" cy="24" r="14" fill="#334155"/>
+<text x="1156" y="29" text-anchor="middle" fill="#94a3b8" font-size="11" font-family="system-ui">D</text>
+<text x="1120" y="28" fill="#94a3b8" font-size="11" font-family="system-ui">Demo User</text>
+
+<!-- Sidebar -->
+<rect x="0" y="48" width="224" height="752" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+
+<!-- Sidebar nav items -->
+<g font-family="system-ui" font-size="13">
+  <rect x="8" y="64" width="208" height="36" rx="6" fill="#2563eb" opacity="0.2"/>
+  <text x="44" y="86" fill="#60a5fa" font-weight="500">Workflows</text>
+  <text x="44" y="120" fill="#64748b">Executions</text>
+  <text x="44" y="152" fill="#64748b">Credentials</text>
+  <text x="44" y="184" fill="#64748b">Templates</text>
+  <text x="44" y="216" fill="#64748b">Environments</text>
+  <rect x="8" y="232" width="208" height="36" rx="6" fill="#0f172a"/>
+  <text x="44" y="254" fill="#60a5fa">CSV Import/Export</text>
+  <text x="44" y="286" fill="#64748b">Settings</text>
+</g>
+
+<!-- Main content -->
+<rect x="224" y="48" width="976" height="752" fill="#0f172a"/>
+
+<!-- Page title -->
+<text x="248" y="84" fill="#f1f5f9" font-size="24" font-weight="700" font-family="system-ui">Workflows</text>
+<text x="248" y="104" fill="#64748b" font-size="12" font-family="system-ui">3 workflows total</text>
+
+<!-- New Workflow button -->
+<rect x="1048" y="72" width="140" height="32" rx="6" fill="#2563eb"/>
+<text x="1118" y="93" text-anchor="middle" fill="white" font-size="12" font-weight="500" font-family="system-ui">+ New Workflow</text>
+
+<!-- Search bar -->
+<rect x="248" y="120" width="944" height="36" rx="8" fill="#1e293b" stroke="#475569" stroke-width="1"/>
+<text x="268" y="143" fill="#475569" font-size="12" font-family="system-ui">Search workflows...</text>
+
+<!-- Workflow cards -->
+<g font-family="system-ui">
+  <!-- Card 1 -->
+  <rect x="248" y="172" width="944" height="80" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1" cursor="pointer"/>
+  <text x="272" y="200" fill="#e2e8f0" font-size="14" font-weight="600">CRM Automation</text>
+  <rect x="388" y="188" width="56" height="20" rx="10" fill="#22c55e" opacity="0.2"/>
+  <text x="416" y="202" text-anchor="middle" fill="#4ade80" font-size="10">active</text>
+  <text x="272" y="224" fill="#94a3b8" font-size="12">Sync contacts with external CRM every hour</text>
+  <text x="272" y="242" fill="#475569" font-size="10">Updated Jun 25, 2026</text>
+  <circle cx="1152" cy="200" r="12" fill="#1e293b" stroke="#475569"/>
+  <text x="1152" y="205" text-anchor="middle" fill="#64748b" font-size="12">...</text>
+
+  <!-- Card 2 -->
+  <rect x="248" y="264" width="944" height="80" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="272" y="292" fill="#e2e8f0" font-size="14" font-weight="600">Email Notifications</text>
+  <rect x="444" y="280" width="56" height="20" rx="10" fill="#334155"/>
+  <text x="472" y="294" text-anchor="middle" fill="#94a3b8" font-size="10">draft</text>
+  <text x="272" y="316" fill="#94a3b8" font-size="12">Send email alerts on schedule</text>
+  <text x="272" y="334" fill="#475569" font-size="10">Updated Jun 24, 2026</text>
+
+  <!-- Card 3 -->
+  <rect x="248" y="356" width="944" height="80" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+  <text x="272" y="384" fill="#e2e8f0" font-size="14" font-weight="600">AI Document Processor</text>
+  <rect x="484" y="372" width="56" height="20" rx="10" fill="#22c55e" opacity="0.2"/>
+  <text x="512" y="386" text-anchor="middle" fill="#4ade80" font-size="10">active</text>
+  <text x="272" y="408" fill="#94a3b8" font-size="12">Process documents using AI agent</text>
+  <text x="272" y="426" fill="#475569" font-size="10">Updated Jun 23, 2026</text>
+</g>
+
+<!-- Stats -->
+<rect x="248" y="470" width="300" height="100" rx="12" fill="#1e293b" stroke="#334155"/>
+<text x="272" y="498" fill="#94a3b8" font-size="11" font-family="system-ui">Active Workflows</text>
+<text x="272" y="530" fill="#e2e8f0" font-size="28" font-weight="700" font-family="system-ui">2</text>
+
+<rect x="564" y="470" width="300" height="100" rx="12" fill="#1e293b" stroke="#334155"/>
+<text x="588" y="498" fill="#94a3b8" font-size="11" font-family="system-ui">Total Executions</text>
+<text x="588" y="530" fill="#e2e8f0" font-size="28" font-weight="700" font-family="system-ui">15</text>
+
+<rect x="880" y="470" width="300" height="100" rx="12" fill="#1e293b" stroke="#334155"/>
+<text x="904" y="498" fill="#94a3b8" font-size="11" font-family="system-ui">Success Rate</text>
+<text x="904" y="530" fill="#4ade80" font-size="28" font-weight="700" font-family="system-ui">93%</text>
+
+<!-- Version badge -->
+<text x="1150" y="780" text-anchor="end" fill="#334155" font-size="10" font-family="system-ui">FlowForge v1.0.0</text>
+</svg>
